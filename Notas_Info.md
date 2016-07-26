@@ -7,3 +7,5 @@
 * acrescentar link de contato
 
 * quando pronta apontar para o endereço midiatatica.info
+
+* como funcionam as tags?
