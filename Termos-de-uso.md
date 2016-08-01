@@ -10,19 +10,15 @@ a não ser a LIVRE fruição e INSURGÊNCIA
 
 ++
 
-Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+* Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
 https://creativecommons.org/licenses/by-nc-sa/4.0/
 
-Copyleft
-É livre a reprodução para fins não comerciais, desde que o autor e a fonte sejam citados e esta nota seja incluída.
-
-http://www.ufrgs.br/soft-livre-edu/arquivos/copyleft-manual-de-uso-pt-br.pdf
+* Copyleft
+É livre a reprodução para fins não comerciais, desde que o autor e a fonte sejam citados e esta nota seja incluída. http://www.ufrgs.br/soft-livre-edu/arquivos/copyleft-manual-de-uso-pt-br.pdf
 
 * Duas leituras que eu gosto mais, por não se tratarem de licenças  mas por si lembrar as considerações em manter um conteúdo livre. 
-
 http://opendatacommons.org/licenses/odbl/summary/
 http://freedomdefined.org/Definition
-
 Tirei esse trecho da página "licença permissiva" do link acima>  "In practice Share Alike or Copyleft clauses provide a  restriction on commercial profits since any reuse making excessive  profits  will soon stimulate a bunch of copycats which will bring prices  down while encouraging even wider distribution of the works - which is  the objective of the free culture licenses. "
 
 ++
