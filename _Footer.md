@@ -1,0 +1,1 @@
+copyleft - O futuro está em aberto - 2017//BRASIL
