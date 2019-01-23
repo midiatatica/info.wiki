@@ -1,10 +1,10 @@
 ### HEADER
-* logo
-* Menu principal:
-** Info (texto de apresentação do site antigo)
-** Cronologia (texto da cronologia editado + categorias a partir das iniciativas desencadeadas)
-** Arquivos táticos (link direto para o site dos arquivos)
-** busca
+* Logo
+* Menu principal
+* * Info (texto de apresentação do site antigo)
+* * Cronologia (texto da cronologia editado + categorias a partir das iniciativas desencadeadas)
+* * Arquivos táticos (link direto para o site dos arquivos)
+* * Busca
 
 ### LOOP
 * Imagem
