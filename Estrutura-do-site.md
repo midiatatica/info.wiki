@@ -1,7 +1,7 @@
 ### HEADER
 * Logo
 * Menu principal
-* * Intro
+* * [Sobre](https://github.com/midiatatica/info/wiki/Reinventeceduras)
 * * Cronologia (texto da cronologia editado + as categorias na linha do tempo)
 * * Arquivos táticos (link direto para o site dos arquivos)
 * * Busca
