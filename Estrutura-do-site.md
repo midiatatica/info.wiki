@@ -1,7 +1,7 @@
 ### HEADER
 * Logo
 * Menu principal
-* * Info (texto de apresentação do site antigo)
+* * Intro
 * * Cronologia (texto da cronologia editado + categorias a partir das iniciativas desencadeadas)
 * * * INICIATIVAS: midia tatica brasil, autolabs, digitofagia, g2g, carnaval ecletico tech, cibersalao, tropixel, comumlab, desarquivo
 * * * REDES: projeto metáfora, metareciclagem, coro-coletivo, tecnoxamanismo
